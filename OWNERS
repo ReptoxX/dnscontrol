@@ -27,6 +27,7 @@ providers/hedns @rblenkinsopp
 providers/hetzner @das7pad
 providers/hexonet @KaiSchwarz-cnic
 providers/hostingde @juliusrickert
+providers/hosttech @reptoxx
 providers/huaweicloud @huihuimoe
 providers/internetbs @pragmaton
 providers/inwx @patschi
